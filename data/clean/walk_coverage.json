@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02",
+  "generated": "2026-12-03",
   "status": "ok",
   "method_note": "Chicago's original metric is % of overdose DEATH POINTS within 500m of a naloxone supply location. Dallas County only publishes tract-level (not address-level) overdose rates, so no death points exist to test. This output instead reports: (a) the % of Dallas County census tracts whose GEOMETRIC centroid (population-weighted centroid not available) falls within 500m of any naloxone supply point -- a coarse areal proxy that says nothing about where residents/deaths are distributed within a tract; (b) a rate-weighted variant summing od_death_rate_per_100k over covered tracts and dividing by the county-wide sum, which up-weights tracts with higher modeled overdose rates but is NOT population- or death-count-weighted and should not be read as '% of deaths near supply'; (c) % of county population within 500m of supply (population assigned to the tract centroid, not distributed within the tract), computed only if data/clean/svi_tracts.geojson provides tract population -- otherwise skipped and noted. All three are approximations made necessary by the lack of point-level mortality data and should be reported as such.",
   "walk_radius_m": 500.0,
@@ -164,7 +164,7 @@
     },
     {
       "geoid": "48113018134",
-      "dist_centroid_to_nearest_supply_m": 7461.9,
+      "dist_centroid_to_nearest_supply_m": 7425.7,
       "within_500m": false,
       "od_death_rate_per_100k": 16.9,
       "totpop": 4931
@@ -2243,7 +2243,7 @@
     },
     {
       "geoid": "48113018159",
-      "dist_centroid_to_nearest_supply_m": 3589.3,
+      "dist_centroid_to_nearest_supply_m": 3573.6,
       "within_500m": false,
       "od_death_rate_per_100k": -999.0,
       "totpop": 5322
@@ -2313,14 +2313,14 @@
     },
     {
       "geoid": "48113018145",
-      "dist_centroid_to_nearest_supply_m": 4144.3,
+      "dist_centroid_to_nearest_supply_m": 4127.0,
       "within_500m": false,
       "od_death_rate_per_100k": 20.6,
       "totpop": 5195
     },
     {
       "geoid": "48113018149",
-      "dist_centroid_to_nearest_supply_m": 9149.8,
+      "dist_centroid_to_nearest_supply_m": 9119.6,
       "within_500m": false,
       "od_death_rate_per_100k": 16.9,
       "totpop": 3329
@@ -2971,28 +2971,28 @@
     },
     {
       "geoid": "48113018142",
-      "dist_centroid_to_nearest_supply_m": 2295.9,
+      "dist_centroid_to_nearest_supply_m": 2229.9,
       "within_500m": false,
       "od_death_rate_per_100k": 15.7,
       "totpop": 4289
     },
     {
       "geoid": "48113018141",
-      "dist_centroid_to_nearest_supply_m": 3500.1,
+      "dist_centroid_to_nearest_supply_m": 3441.1,
       "within_500m": false,
       "od_death_rate_per_100k": 15.7,
       "totpop": 3072
     },
     {
       "geoid": "48113018137",
-      "dist_centroid_to_nearest_supply_m": 2231.3,
+      "dist_centroid_to_nearest_supply_m": 2203.5,
       "within_500m": false,
       "od_death_rate_per_100k": 15.7,
       "totpop": 4837
     },
     {
       "geoid": "48113018138",
-      "dist_centroid_to_nearest_supply_m": 1552.2,
+      "dist_centroid_to_nearest_supply_m": 1610.3,
       "within_500m": false,
       "od_death_rate_per_100k": 18.8,
       "totpop": 5045
@@ -3328,7 +3328,7 @@
     },
     {
       "geoid": "48113018132",
-      "dist_centroid_to_nearest_supply_m": 1215.6,
+      "dist_centroid_to_nearest_supply_m": 1273.0,
       "within_500m": false,
       "od_death_rate_per_100k": 18.8,
       "totpop": 6268
@@ -4441,7 +4441,7 @@
     },
     {
       "geoid": "48113018135",
-      "dist_centroid_to_nearest_supply_m": 5348.0,
+      "dist_centroid_to_nearest_supply_m": 5304.2,
       "within_500m": false,
       "od_death_rate_per_100k": 20.6,
       "totpop": 4814

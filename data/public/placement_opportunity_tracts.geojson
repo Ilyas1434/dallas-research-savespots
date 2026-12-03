@@ -12606,7 +12606,7 @@
         "need_grounded": 0.380323,
         "tier": 2,
         "tier_label": "Tier 2 (moderate vulnerability)",
-        "composite_score": 0.484195,
+        "composite_score": 0.484901,
         "totpop": 6268
       },
       "geometry": {
@@ -12658,7 +12658,7 @@
         "need_grounded": 0.438308,
         "tier": 2,
         "tier_label": "Tier 2 (moderate vulnerability)",
-        "composite_score": 0.5408,
+        "composite_score": 0.540355,
         "totpop": 4931
       },
       "geometry": {
@@ -12684,7 +12684,7 @@
         "need_grounded": 0.430471,
         "tier": 2,
         "tier_label": "Tier 2 (moderate vulnerability)",
-        "composite_score": 0.527495,
+        "composite_score": 0.526957,
         "totpop": 4814
       },
       "geometry": {
@@ -12710,7 +12710,7 @@
         "need_grounded": 0.511279,
         "tier": 2,
         "tier_label": "Tier 2 (moderate vulnerability)",
-        "composite_score": 0.484863,
+        "composite_score": 0.484521,
         "totpop": 4837
       },
       "geometry": {
@@ -12736,7 +12736,7 @@
         "need_grounded": 0.482183,
         "tier": 2,
         "tier_label": "Tier 2 (moderate vulnerability)",
-        "composite_score": 0.49893,
+        "composite_score": 0.499644,
         "totpop": 5045
       },
       "geometry": {
@@ -12788,7 +12788,7 @@
         "need_grounded": 0.572004,
         "tier": 1,
         "tier_label": "Tier 1 (highest vulnerability)",
-        "composite_score": 0.560838,
+        "composite_score": 0.560113,
         "totpop": 3072
       },
       "geometry": {
@@ -12814,7 +12814,7 @@
         "need_grounded": 0.462608,
         "tier": 2,
         "tier_label": "Tier 2 (moderate vulnerability)",
-        "composite_score": 0.502782,
+        "composite_score": 0.501971,
         "totpop": 4289
       },
       "geometry": {
@@ -12866,7 +12866,7 @@
         "need_grounded": 0.332313,
         "tier": 2,
         "tier_label": "Tier 2 (moderate vulnerability)",
-        "composite_score": 0.477996,
+        "composite_score": 0.477784,
         "totpop": 5195
       },
       "geometry": {
@@ -12944,7 +12944,7 @@
         "need_grounded": 0.393772,
         "tier": 1,
         "tier_label": "Tier 1 (highest vulnerability)",
-        "composite_score": 0.582254,
+        "composite_score": 0.581883,
         "totpop": 3329
       },
       "geometry": {
@@ -13204,7 +13204,7 @@
         "need_grounded": 0.293514,
         "tier": 3,
         "tier_label": "Tier 3 (lower vulnerability)",
-        "composite_score": 0.264431,
+        "composite_score": 0.264238,
         "totpop": 5322
       },
       "geometry": {

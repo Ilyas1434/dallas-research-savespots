@@ -1,7 +1,7 @@
 {
   "type": "FeatureCollection",
   "properties": {
-    "generated": "2026-12-02",
+    "generated": "2026-12-03",
     "county": "Dallas County, TX (GEOID 48113)",
     "n_features": 41,
     "n_with_geometry": 40,
@@ -606,8 +606,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -96.56731799999994,
-          32.84462700000006
+          -96.56660840899997,
+          32.84465239300005
         ]
       },
       "properties": {
