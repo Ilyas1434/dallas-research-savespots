@@ -1,15 +1,15 @@
 {
   "module": "mortality_units",
-  "pulled_at": "2026-12-06T17:05:52.367621+00:00",
+  "pulled_at": "2026-12-07T21:51:48.879175+00:00",
   "description": "CDC drug-overdose death rates published at CDC's NATIVE reporting geography (4day-mt2f aggregation units), one feature per unit. Companion to tract_overdose.geojson, which explodes the same rates onto constituent census tracts for tract-level joins elsewhere in the pipeline and therefore visually smears variance across ~4.3 tracts per unit on average.",
   "method_note": "CDC's native reporting geography; rates are CDC's published model-based values, shown here without downscaling.",
   "source": {
     "resource": "https://data.cdc.gov/resource/4day-mt2f.json",
     "dataset": "4day-mt2f",
-    "raw_snapshot": "data/raw/tract_drug_od_2026-12-06.json",
+    "raw_snapshot": "data/raw/tract_drug_od_2026-12-07.json",
     "intent": "Drug_OD",
-    "period": "2025-05/2026-04",
-    "data_as_of": "2026-11-05"
+    "period": "2025-06/2026-05",
+    "data_as_of": "2026-12-07"
   },
   "tract_geometry": {
     "resource": "https://www2.census.gov/geo/tiger/TIGER2024/TRACT/tl_2024_48_tract.zip",
@@ -24,11 +24,11 @@
       "count_suppressed_units": 141,
       "rate_quartiles_per_100k": {
         "min": -999.0,
-        "q1": 13.925,
-        "median": 18.85,
-        "q3": 23.9,
-        "max": 71.5,
-        "mean": -20.439,
+        "q1": 13.625,
+        "median": 18.2,
+        "q3": 23.175,
+        "max": 75.4,
+        "mean": -27.565,
         "n": 150
       }
     }
