@@ -1,12 +1,12 @@
 {
   "meta": {
-    "generated": "2026-12-02T07:18:54.449712",
+    "generated": "2027-01-01T17:47:48.975383",
     "tract_source": "TIGER 2024 tl_2024_48_tract.zip, COUNTYFP=113 (Dallas County), n_tracts=645",
     "sources": {
       "311": {
         "endpoint": "https://www.dallasopendata.com/resource/d7e7-envw.json",
         "coverage": "Oct 2020 - present (live, actively updated)",
-        "window_used": "2024-12-02 to 2026-12-02 (last 24 months)",
+        "window_used": "2025-01-01 to 2027-01-01 (last 24 months)",
         "categories": {
           "illegal_dumping": [
             "Illegal Dumping Sign - CCS",
@@ -30,8 +30,8 @@
             "Sanitation Litter Cans - SAN"
           ]
         },
-        "rows_fetched": 8718,
-        "rows_matched_to_tract": 8587,
+        "rows_fetched": 8863,
+        "rows_matched_to_tract": 8725,
         "excluded_note": "'Code Concern - CCS' (683k lifetime records, largest 311 type) excluded: undifferentiated catch-all with no sub-type field, cannot be isolated as a specific blight category."
       },
       "code_violations": {
@@ -115,11 +115,11 @@
       "vacancy_proxy_addresses": 0
     },
     "48113012211": {
-      "blight_311_24mo": 51,
+      "blight_311_24mo": 52,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 1,
         "graffiti": 2,
-        "litter": 48
+        "litter": 49
       },
       "violations_alltime_2013_2018": 1558,
       "violations_alltime_2013_2018_by_category": {
@@ -134,11 +134,11 @@
       "vacancy_proxy_addresses": 33
     },
     "48113012400": {
-      "blight_311_24mo": 43,
+      "blight_311_24mo": 42,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 2,
         "graffiti": 2,
-        "litter": 39
+        "litter": 38
       },
       "violations_alltime_2013_2018": 2369,
       "violations_alltime_2013_2018_by_category": {
@@ -229,11 +229,11 @@
       "vacancy_proxy_addresses": 0
     },
     "48113016607": {
-      "blight_311_24mo": 6,
+      "blight_311_24mo": 7,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 0,
         "graffiti": 0,
-        "litter": 6
+        "litter": 7
       },
       "violations_alltime_2013_2018": 133,
       "violations_alltime_2013_2018_by_category": {
@@ -267,9 +267,9 @@
       "vacancy_proxy_addresses": 0
     },
     "48113013609": {
-      "blight_311_24mo": 6,
+      "blight_311_24mo": 7,
       "blight_311_24mo_by_category": {
-        "illegal_dumping": 0,
+        "illegal_dumping": 1,
         "graffiti": 0,
         "litter": 6
       },
@@ -438,10 +438,10 @@
       "vacancy_proxy_addresses": 0
     },
     "48113013625": {
-      "blight_311_24mo": 0,
+      "blight_311_24mo": 1,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 0,
-        "graffiti": 0,
+        "graffiti": 1,
         "litter": 0
       },
       "violations_alltime_2013_2018": 2,
@@ -495,10 +495,10 @@
       "vacancy_proxy_addresses": 42
     },
     "48113011701": {
-      "blight_311_24mo": 26,
+      "blight_311_24mo": 23,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 2,
-        "graffiti": 5,
+        "graffiti": 2,
         "litter": 19
       },
       "violations_alltime_2013_2018": 1655,
@@ -514,10 +514,10 @@
       "vacancy_proxy_addresses": 50
     },
     "48113011702": {
-      "blight_311_24mo": 15,
+      "blight_311_24mo": 14,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 2,
-        "graffiti": 2,
+        "graffiti": 1,
         "litter": 11
       },
       "violations_alltime_2013_2018": 957,
@@ -533,11 +533,11 @@
       "vacancy_proxy_addresses": 44
     },
     "48113012000": {
-      "blight_311_24mo": 45,
+      "blight_311_24mo": 48,
       "blight_311_24mo_by_category": {
-        "illegal_dumping": 7,
+        "illegal_dumping": 8,
         "graffiti": 0,
-        "litter": 38
+        "litter": 40
       },
       "violations_alltime_2013_2018": 1457,
       "violations_alltime_2013_2018_by_category": {
@@ -552,11 +552,11 @@
       "vacancy_proxy_addresses": 36
     },
     "48113012206": {
-      "blight_311_24mo": 44,
+      "blight_311_24mo": 46,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 1,
         "graffiti": 2,
-        "litter": 41
+        "litter": 43
       },
       "violations_alltime_2013_2018": 1790,
       "violations_alltime_2013_2018_by_category": {
@@ -571,11 +571,11 @@
       "vacancy_proxy_addresses": 51
     },
     "48113012207": {
-      "blight_311_24mo": 88,
+      "blight_311_24mo": 89,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 2,
         "graffiti": 0,
-        "litter": 86
+        "litter": 87
       },
       "violations_alltime_2013_2018": 1979,
       "violations_alltime_2013_2018_by_category": {
@@ -590,11 +590,11 @@
       "vacancy_proxy_addresses": 55
     },
     "48113012208": {
-      "blight_311_24mo": 20,
+      "blight_311_24mo": 21,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 1,
         "graffiti": 1,
-        "litter": 18
+        "litter": 19
       },
       "violations_alltime_2013_2018": 78,
       "violations_alltime_2013_2018_by_category": {
@@ -628,11 +628,11 @@
       "vacancy_proxy_addresses": 11
     },
     "48113980100": {
-      "blight_311_24mo": 6,
+      "blight_311_24mo": 9,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 0,
         "graffiti": 1,
-        "litter": 5
+        "litter": 8
       },
       "violations_alltime_2013_2018": 103,
       "violations_alltime_2013_2018_by_category": {
@@ -685,11 +685,11 @@
       "vacancy_proxy_addresses": 0
     },
     "48113007101": {
-      "blight_311_24mo": 10,
+      "blight_311_24mo": 11,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 0,
         "graffiti": 0,
-        "litter": 10
+        "litter": 11
       },
       "violations_alltime_2013_2018": 113,
       "violations_alltime_2013_2018_by_category": {
@@ -723,11 +723,11 @@
       "vacancy_proxy_addresses": 0
     },
     "48113009105": {
-      "blight_311_24mo": 19,
+      "blight_311_24mo": 18,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 0,
         "graffiti": 1,
-        "litter": 18
+        "litter": 17
       },
       "violations_alltime_2013_2018": 765,
       "violations_alltime_2013_2018_by_category": {
@@ -742,11 +742,11 @@
       "vacancy_proxy_addresses": 14
     },
     "48113012210": {
-      "blight_311_24mo": 33,
+      "blight_311_24mo": 34,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 2,
         "graffiti": 2,
-        "litter": 29
+        "litter": 30
       },
       "violations_alltime_2013_2018": 800,
       "violations_alltime_2013_2018_by_category": {
@@ -799,11 +799,11 @@
       "vacancy_proxy_addresses": 0
     },
     "48113004201": {
-      "blight_311_24mo": 297,
+      "blight_311_24mo": 306,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 3,
-        "graffiti": 33,
-        "litter": 261
+        "graffiti": 32,
+        "litter": 271
       },
       "violations_alltime_2013_2018": 1487,
       "violations_alltime_2013_2018_by_category": {
@@ -820,8 +820,8 @@
     "48113017102": {
       "blight_311_24mo": 54,
       "blight_311_24mo_by_category": {
-        "illegal_dumping": 13,
-        "graffiti": 2,
+        "illegal_dumping": 14,
+        "graffiti": 1,
         "litter": 39
       },
       "violations_alltime_2013_2018": 2654,
@@ -856,9 +856,9 @@
       "vacancy_proxy_addresses": 38
     },
     "48113005901": {
-      "blight_311_24mo": 10,
+      "blight_311_24mo": 11,
       "blight_311_24mo_by_category": {
-        "illegal_dumping": 1,
+        "illegal_dumping": 2,
         "graffiti": 0,
         "litter": 9
       },
@@ -875,11 +875,11 @@
       "vacancy_proxy_addresses": 125
     },
     "48113006001": {
-      "blight_311_24mo": 5,
+      "blight_311_24mo": 7,
       "blight_311_24mo_by_category": {
-        "illegal_dumping": 0,
+        "illegal_dumping": 1,
         "graffiti": 1,
-        "litter": 4
+        "litter": 5
       },
       "violations_alltime_2013_2018": 1802,
       "violations_alltime_2013_2018_by_category": {
@@ -894,11 +894,11 @@
       "vacancy_proxy_addresses": 60
     },
     "48113006002": {
-      "blight_311_24mo": 23,
+      "blight_311_24mo": 25,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 2,
-        "graffiti": 4,
-        "litter": 17
+        "graffiti": 3,
+        "litter": 20
       },
       "violations_alltime_2013_2018": 554,
       "violations_alltime_2013_2018_by_category": {
@@ -916,8 +916,8 @@
       "blight_311_24mo": 41,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 4,
-        "graffiti": 11,
-        "litter": 26
+        "graffiti": 9,
+        "litter": 28
       },
       "violations_alltime_2013_2018": 1880,
       "violations_alltime_2013_2018_by_category": {
@@ -951,10 +951,10 @@
       "vacancy_proxy_addresses": 47
     },
     "48113006302": {
-      "blight_311_24mo": 20,
+      "blight_311_24mo": 19,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 2,
-        "graffiti": 14,
+        "graffiti": 13,
         "litter": 4
       },
       "violations_alltime_2013_2018": 1936,
@@ -1027,10 +1027,10 @@
       "vacancy_proxy_addresses": 127
     },
     "48113002100": {
-      "blight_311_24mo": 48,
+      "blight_311_24mo": 47,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 1,
-        "graffiti": 17,
+        "graffiti": 16,
         "litter": 30
       },
       "violations_alltime_2013_2018": 124,
@@ -1046,10 +1046,10 @@
       "vacancy_proxy_addresses": 0
     },
     "48113001202": {
-      "blight_311_24mo": 49,
+      "blight_311_24mo": 50,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 0,
-        "graffiti": 20,
+        "graffiti": 21,
         "litter": 29
       },
       "violations_alltime_2013_2018": 831,
@@ -1065,10 +1065,10 @@
       "vacancy_proxy_addresses": 11
     },
     "48113001203": {
-      "blight_311_24mo": 7,
+      "blight_311_24mo": 8,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 0,
-        "graffiti": 2,
+        "graffiti": 3,
         "litter": 5
       },
       "violations_alltime_2013_2018": 594,
@@ -1122,11 +1122,11 @@
       "vacancy_proxy_addresses": 0
     },
     "48113008703": {
-      "blight_311_24mo": 8,
+      "blight_311_24mo": 10,
       "blight_311_24mo_by_category": {
-        "illegal_dumping": 2,
+        "illegal_dumping": 3,
         "graffiti": 0,
-        "litter": 6
+        "litter": 7
       },
       "violations_alltime_2013_2018": 4356,
       "violations_alltime_2013_2018_by_category": {
@@ -1369,10 +1369,10 @@
       "vacancy_proxy_addresses": 5
     },
     "48113007801": {
-      "blight_311_24mo": 12,
+      "blight_311_24mo": 11,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 1,
-        "graffiti": 2,
+        "graffiti": 1,
         "litter": 9
       },
       "violations_alltime_2013_2018": 105,
@@ -1388,11 +1388,11 @@
       "vacancy_proxy_addresses": 1
     },
     "48113007805": {
-      "blight_311_24mo": 54,
+      "blight_311_24mo": 52,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 4,
-        "graffiti": 18,
-        "litter": 32
+        "graffiti": 14,
+        "litter": 34
       },
       "violations_alltime_2013_2018": 778,
       "violations_alltime_2013_2018_by_category": {
@@ -1407,10 +1407,10 @@
       "vacancy_proxy_addresses": 23
     },
     "48113004700": {
-      "blight_311_24mo": 56,
+      "blight_311_24mo": 50,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 2,
-        "graffiti": 40,
+        "graffiti": 34,
         "litter": 14
       },
       "violations_alltime_2013_2018": 1572,
@@ -1445,11 +1445,11 @@
       "vacancy_proxy_addresses": 60
     },
     "48113005000": {
-      "blight_311_24mo": 27,
+      "blight_311_24mo": 28,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 3,
         "graffiti": 15,
-        "litter": 9
+        "litter": 10
       },
       "violations_alltime_2013_2018": 1565,
       "violations_alltime_2013_2018_by_category": {
@@ -1464,11 +1464,11 @@
       "vacancy_proxy_addresses": 25
     },
     "48113005100": {
-      "blight_311_24mo": 16,
+      "blight_311_24mo": 18,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 1,
         "graffiti": 4,
-        "litter": 11
+        "litter": 13
       },
       "violations_alltime_2013_2018": 1370,
       "violations_alltime_2013_2018_by_category": {
@@ -1483,11 +1483,11 @@
       "vacancy_proxy_addresses": 33
     },
     "48113005200": {
-      "blight_311_24mo": 12,
+      "blight_311_24mo": 14,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 2,
         "graffiti": 1,
-        "litter": 9
+        "litter": 11
       },
       "violations_alltime_2013_2018": 2606,
       "violations_alltime_2013_2018_by_category": {
@@ -1521,11 +1521,11 @@
       "vacancy_proxy_addresses": 152
     },
     "48113019019": {
-      "blight_311_24mo": 31,
+      "blight_311_24mo": 32,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 4,
         "graffiti": 0,
-        "litter": 27
+        "litter": 28
       },
       "violations_alltime_2013_2018": 1062,
       "violations_alltime_2013_2018_by_category": {
@@ -1540,11 +1540,11 @@
       "vacancy_proxy_addresses": 29
     },
     "48113005400": {
-      "blight_311_24mo": 45,
+      "blight_311_24mo": 46,
       "blight_311_24mo_by_category": {
-        "illegal_dumping": 9,
-        "graffiti": 10,
-        "litter": 26
+        "illegal_dumping": 10,
+        "graffiti": 9,
+        "litter": 27
       },
       "violations_alltime_2013_2018": 2990,
       "violations_alltime_2013_2018_by_category": {
@@ -1559,9 +1559,9 @@
       "vacancy_proxy_addresses": 84
     },
     "48113005500": {
-      "blight_311_24mo": 37,
+      "blight_311_24mo": 38,
       "blight_311_24mo_by_category": {
-        "illegal_dumping": 2,
+        "illegal_dumping": 3,
         "graffiti": 2,
         "litter": 33
       },
@@ -1578,11 +1578,11 @@
       "vacancy_proxy_addresses": 123
     },
     "48113005300": {
-      "blight_311_24mo": 14,
+      "blight_311_24mo": 15,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 3,
         "graffiti": 1,
-        "litter": 10
+        "litter": 11
       },
       "violations_alltime_2013_2018": 2078,
       "violations_alltime_2013_2018_by_category": {
@@ -1599,9 +1599,9 @@
     "48113005600": {
       "blight_311_24mo": 29,
       "blight_311_24mo_by_category": {
-        "illegal_dumping": 6,
+        "illegal_dumping": 5,
         "graffiti": 1,
-        "litter": 22
+        "litter": 23
       },
       "violations_alltime_2013_2018": 2281,
       "violations_alltime_2013_2018_by_category": {
@@ -1654,11 +1654,11 @@
       "vacancy_proxy_addresses": 228
     },
     "48113007815": {
-      "blight_311_24mo": 14,
+      "blight_311_24mo": 16,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 1,
         "graffiti": 3,
-        "litter": 10
+        "litter": 12
       },
       "violations_alltime_2013_2018": 218,
       "violations_alltime_2013_2018_by_category": {
@@ -1730,11 +1730,11 @@
       "vacancy_proxy_addresses": 4
     },
     "48113002400": {
-      "blight_311_24mo": 33,
+      "blight_311_24mo": 35,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 3,
         "graffiti": 3,
-        "litter": 27
+        "litter": 29
       },
       "violations_alltime_2013_2018": 2344,
       "violations_alltime_2013_2018_by_category": {
@@ -1749,11 +1749,11 @@
       "vacancy_proxy_addresses": 44
     },
     "48113008000": {
-      "blight_311_24mo": 15,
+      "blight_311_24mo": 18,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 0,
-        "graffiti": 2,
-        "litter": 13
+        "graffiti": 3,
+        "litter": 15
       },
       "violations_alltime_2013_2018": 1050,
       "violations_alltime_2013_2018_by_category": {
@@ -1787,9 +1787,9 @@
       "vacancy_proxy_addresses": 31
     },
     "48113011401": {
-      "blight_311_24mo": 19,
+      "blight_311_24mo": 17,
       "blight_311_24mo_by_category": {
-        "illegal_dumping": 3,
+        "illegal_dumping": 1,
         "graffiti": 1,
         "litter": 15
       },
@@ -1806,9 +1806,9 @@
       "vacancy_proxy_addresses": 164
     },
     "48113008802": {
-      "blight_311_24mo": 17,
+      "blight_311_24mo": 18,
       "blight_311_24mo_by_category": {
-        "illegal_dumping": 0,
+        "illegal_dumping": 1,
         "graffiti": 0,
         "litter": 17
       },
@@ -1825,11 +1825,11 @@
       "vacancy_proxy_addresses": 85
     },
     "48113009603": {
-      "blight_311_24mo": 16,
+      "blight_311_24mo": 14,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 0,
         "graffiti": 5,
-        "litter": 11
+        "litter": 9
       },
       "violations_alltime_2013_2018": 646,
       "violations_alltime_2013_2018_by_category": {
@@ -1844,11 +1844,11 @@
       "vacancy_proxy_addresses": 8
     },
     "48113009604": {
-      "blight_311_24mo": 69,
+      "blight_311_24mo": 70,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 1,
         "graffiti": 12,
-        "litter": 56
+        "litter": 57
       },
       "violations_alltime_2013_2018": 546,
       "violations_alltime_2013_2018_by_category": {
@@ -1863,11 +1863,11 @@
       "vacancy_proxy_addresses": 9
     },
     "48113009605": {
-      "blight_311_24mo": 33,
+      "blight_311_24mo": 32,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 0,
-        "graffiti": 20,
-        "litter": 13
+        "graffiti": 18,
+        "litter": 14
       },
       "violations_alltime_2013_2018": 900,
       "violations_alltime_2013_2018_by_category": {
@@ -1901,10 +1901,10 @@
       "vacancy_proxy_addresses": 35
     },
     "48113009608": {
-      "blight_311_24mo": 11,
+      "blight_311_24mo": 12,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 1,
-        "graffiti": 1,
+        "graffiti": 2,
         "litter": 9
       },
       "violations_alltime_2013_2018": 793,
@@ -1939,10 +1939,10 @@
       "vacancy_proxy_addresses": 9
     },
     "48113009611": {
-      "blight_311_24mo": 12,
+      "blight_311_24mo": 13,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 1,
-        "graffiti": 2,
+        "graffiti": 3,
         "litter": 9
       },
       "violations_alltime_2013_2018": 1816,
@@ -1977,9 +1977,9 @@
       "vacancy_proxy_addresses": 22
     },
     "48113009202": {
-      "blight_311_24mo": 32,
+      "blight_311_24mo": 30,
       "blight_311_24mo_by_category": {
-        "illegal_dumping": 8,
+        "illegal_dumping": 6,
         "graffiti": 0,
         "litter": 24
       },
@@ -1996,11 +1996,11 @@
       "vacancy_proxy_addresses": 45
     },
     "48113009301": {
-      "blight_311_24mo": 18,
+      "blight_311_24mo": 19,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 0,
         "graffiti": 0,
-        "litter": 18
+        "litter": 19
       },
       "violations_alltime_2013_2018": 1141,
       "violations_alltime_2013_2018_by_category": {
@@ -2015,11 +2015,11 @@
       "vacancy_proxy_addresses": 28
     },
     "48113009304": {
-      "blight_311_24mo": 20,
+      "blight_311_24mo": 24,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 1,
-        "graffiti": 2,
-        "litter": 17
+        "graffiti": 3,
+        "litter": 20
       },
       "violations_alltime_2013_2018": 1336,
       "violations_alltime_2013_2018_by_category": {
@@ -2224,10 +2224,10 @@
       "vacancy_proxy_addresses": 0
     },
     "48113018507": {
-      "blight_311_24mo": 12,
+      "blight_311_24mo": 11,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 0,
-        "graffiti": 7,
+        "graffiti": 6,
         "litter": 5
       },
       "violations_alltime_2013_2018": 20,
@@ -2281,11 +2281,11 @@
       "vacancy_proxy_addresses": 0
     },
     "48113012802": {
-      "blight_311_24mo": 39,
+      "blight_311_24mo": 38,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 6,
         "graffiti": 2,
-        "litter": 31
+        "litter": 30
       },
       "violations_alltime_2013_2018": 1659,
       "violations_alltime_2013_2018_by_category": {
@@ -2319,11 +2319,11 @@
       "vacancy_proxy_addresses": 0
     },
     "48113008402": {
-      "blight_311_24mo": 65,
+      "blight_311_24mo": 69,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 1,
-        "graffiti": 2,
-        "litter": 62
+        "graffiti": 3,
+        "litter": 65
       },
       "violations_alltime_2013_2018": 2062,
       "violations_alltime_2013_2018_by_category": {
@@ -2395,10 +2395,10 @@
       "vacancy_proxy_addresses": 0
     },
     "48113008101": {
-      "blight_311_24mo": 6,
+      "blight_311_24mo": 7,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 1,
-        "graffiti": 0,
+        "graffiti": 1,
         "litter": 5
       },
       "violations_alltime_2013_2018": 78,
@@ -2433,11 +2433,11 @@
       "vacancy_proxy_addresses": 0
     },
     "48113013202": {
-      "blight_311_24mo": 57,
+      "blight_311_24mo": 56,
       "blight_311_24mo_by_category": {
-        "illegal_dumping": 1,
-        "graffiti": 14,
-        "litter": 42
+        "illegal_dumping": 2,
+        "graffiti": 11,
+        "litter": 43
       },
       "violations_alltime_2013_2018": 71,
       "violations_alltime_2013_2018_by_category": {
@@ -2452,11 +2452,11 @@
       "vacancy_proxy_addresses": 0
     },
     "48113013012": {
-      "blight_311_24mo": 5,
+      "blight_311_24mo": 4,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 0,
-        "graffiti": 3,
-        "litter": 2
+        "graffiti": 1,
+        "litter": 3
       },
       "violations_alltime_2013_2018": 425,
       "violations_alltime_2013_2018_by_category": {
@@ -2474,8 +2474,8 @@
       "blight_311_24mo": 29,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 4,
-        "graffiti": 7,
-        "litter": 18
+        "graffiti": 9,
+        "litter": 16
       },
       "violations_alltime_2013_2018": 1885,
       "violations_alltime_2013_2018_by_category": {
@@ -2509,11 +2509,11 @@
       "vacancy_proxy_addresses": 15
     },
     "48113000801": {
-      "blight_311_24mo": 35,
+      "blight_311_24mo": 36,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 4,
         "graffiti": 2,
-        "litter": 29
+        "litter": 30
       },
       "violations_alltime_2013_2018": 1536,
       "violations_alltime_2013_2018_by_category": {
@@ -2566,11 +2566,11 @@
       "vacancy_proxy_addresses": 0
     },
     "48113012801": {
-      "blight_311_24mo": 21,
+      "blight_311_24mo": 22,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 0,
         "graffiti": 0,
-        "litter": 21
+        "litter": 22
       },
       "violations_alltime_2013_2018": 757,
       "violations_alltime_2013_2018_by_category": {
@@ -2661,11 +2661,11 @@
       "vacancy_proxy_addresses": 30
     },
     "48113016635": {
-      "blight_311_24mo": 9,
+      "blight_311_24mo": 10,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 0,
         "graffiti": 0,
-        "litter": 9
+        "litter": 10
       },
       "violations_alltime_2013_2018": 67,
       "violations_alltime_2013_2018_by_category": {
@@ -2699,11 +2699,11 @@
       "vacancy_proxy_addresses": 14
     },
     "48113007702": {
-      "blight_311_24mo": 7,
+      "blight_311_24mo": 6,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 0,
         "graffiti": 0,
-        "litter": 7
+        "litter": 6
       },
       "violations_alltime_2013_2018": 474,
       "violations_alltime_2013_2018_by_category": {
@@ -2813,11 +2813,11 @@
       "vacancy_proxy_addresses": 0
     },
     "48113010001": {
-      "blight_311_24mo": 61,
+      "blight_311_24mo": 59,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 0,
-        "graffiti": 9,
-        "litter": 52
+        "graffiti": 6,
+        "litter": 53
       },
       "violations_alltime_2013_2018": 1187,
       "violations_alltime_2013_2018_by_category": {
@@ -3383,11 +3383,11 @@
       "vacancy_proxy_addresses": 0
     },
     "48113002001": {
-      "blight_311_24mo": 190,
+      "blight_311_24mo": 194,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 0,
-        "graffiti": 86,
-        "litter": 104
+        "graffiti": 88,
+        "litter": 106
       },
       "violations_alltime_2013_2018": 692,
       "violations_alltime_2013_2018_by_category": {
@@ -3611,10 +3611,10 @@
       "vacancy_proxy_addresses": 1
     },
     "48113000703": {
-      "blight_311_24mo": 12,
+      "blight_311_24mo": 11,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 6,
-        "graffiti": 2,
+        "graffiti": 1,
         "litter": 4
       },
       "violations_alltime_2013_2018": 158,
@@ -3706,11 +3706,11 @@
       "vacancy_proxy_addresses": 7
     },
     "48113016533": {
-      "blight_311_24mo": 24,
+      "blight_311_24mo": 26,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 7,
         "graffiti": 4,
-        "litter": 13
+        "litter": 15
       },
       "violations_alltime_2013_2018": 1218,
       "violations_alltime_2013_2018_by_category": {
@@ -3744,10 +3744,10 @@
       "vacancy_proxy_addresses": 0
     },
     "48113003103": {
-      "blight_311_24mo": 23,
+      "blight_311_24mo": 22,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 2,
-        "graffiti": 17,
+        "graffiti": 16,
         "litter": 4
       },
       "violations_alltime_2013_2018": 347,
@@ -3763,9 +3763,9 @@
       "vacancy_proxy_addresses": 0
     },
     "48113010809": {
-      "blight_311_24mo": 8,
+      "blight_311_24mo": 7,
       "blight_311_24mo_by_category": {
-        "illegal_dumping": 1,
+        "illegal_dumping": 0,
         "graffiti": 2,
         "litter": 5
       },
@@ -3953,11 +3953,11 @@
       "vacancy_proxy_addresses": 0
     },
     "48113020800": {
-      "blight_311_24mo": 137,
+      "blight_311_24mo": 138,
       "blight_311_24mo_by_category": {
-        "illegal_dumping": 15,
-        "graffiti": 7,
-        "litter": 115
+        "illegal_dumping": 14,
+        "graffiti": 5,
+        "litter": 119
       },
       "violations_alltime_2013_2018": 10569,
       "violations_alltime_2013_2018_by_category": {
@@ -3972,11 +3972,11 @@
       "vacancy_proxy_addresses": 375
     },
     "48113000802": {
-      "blight_311_24mo": 14,
+      "blight_311_24mo": 15,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 0,
         "graffiti": 9,
-        "litter": 5
+        "litter": 6
       },
       "violations_alltime_2013_2018": 608,
       "violations_alltime_2013_2018_by_category": {
@@ -3991,11 +3991,11 @@
       "vacancy_proxy_addresses": 19
     },
     "48113001602": {
-      "blight_311_24mo": 45,
+      "blight_311_24mo": 48,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 3,
-        "graffiti": 7,
-        "litter": 35
+        "graffiti": 9,
+        "litter": 36
       },
       "violations_alltime_2013_2018": 851,
       "violations_alltime_2013_2018_by_category": {
@@ -4010,11 +4010,11 @@
       "vacancy_proxy_addresses": 14
     },
     "48113020401": {
-      "blight_311_24mo": 77,
+      "blight_311_24mo": 75,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 0,
-        "graffiti": 18,
-        "litter": 59
+        "graffiti": 15,
+        "litter": 60
       },
       "violations_alltime_2013_2018": 3343,
       "violations_alltime_2013_2018_by_category": {
@@ -4127,8 +4127,8 @@
       "blight_311_24mo": 6,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 1,
-        "graffiti": 2,
-        "litter": 3
+        "graffiti": 1,
+        "litter": 4
       },
       "violations_alltime_2013_2018": 1334,
       "violations_alltime_2013_2018_by_category": {
@@ -4219,11 +4219,11 @@
       "vacancy_proxy_addresses": 0
     },
     "48113000501": {
-      "blight_311_24mo": 16,
+      "blight_311_24mo": 18,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 2,
         "graffiti": 10,
-        "litter": 4
+        "litter": 6
       },
       "violations_alltime_2013_2018": 275,
       "violations_alltime_2013_2018_by_category": {
@@ -4333,11 +4333,11 @@
       "vacancy_proxy_addresses": 0
     },
     "48113000704": {
-      "blight_311_24mo": 9,
+      "blight_311_24mo": 11,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 0,
         "graffiti": 3,
-        "litter": 6
+        "litter": 8
       },
       "violations_alltime_2013_2018": 34,
       "violations_alltime_2013_2018_by_category": {
@@ -4428,9 +4428,9 @@
       "vacancy_proxy_addresses": 0
     },
     "48113010808": {
-      "blight_311_24mo": 11,
+      "blight_311_24mo": 12,
       "blight_311_24mo_by_category": {
-        "illegal_dumping": 3,
+        "illegal_dumping": 4,
         "graffiti": 1,
         "litter": 7
       },
@@ -4485,11 +4485,11 @@
       "vacancy_proxy_addresses": 46
     },
     "48113011004": {
-      "blight_311_24mo": 1,
+      "blight_311_24mo": 2,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 0,
         "graffiti": 0,
-        "litter": 1
+        "litter": 2
       },
       "violations_alltime_2013_2018": 908,
       "violations_alltime_2013_2018_by_category": {
@@ -4542,11 +4542,11 @@
       "vacancy_proxy_addresses": 0
     },
     "48113013629": {
-      "blight_311_24mo": 0,
+      "blight_311_24mo": 1,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 0,
         "graffiti": 0,
-        "litter": 0
+        "litter": 1
       },
       "violations_alltime_2013_2018": 8,
       "violations_alltime_2013_2018_by_category": {
@@ -4580,9 +4580,9 @@
       "vacancy_proxy_addresses": 0
     },
     "48113016711": {
-      "blight_311_24mo": 11,
+      "blight_311_24mo": 10,
       "blight_311_24mo_by_category": {
-        "illegal_dumping": 5,
+        "illegal_dumping": 4,
         "graffiti": 1,
         "litter": 5
       },
@@ -4599,11 +4599,11 @@
       "vacancy_proxy_addresses": 34
     },
     "48113011201": {
-      "blight_311_24mo": 18,
+      "blight_311_24mo": 19,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 3,
         "graffiti": 0,
-        "litter": 15
+        "litter": 16
       },
       "violations_alltime_2013_2018": 1128,
       "violations_alltime_2013_2018_by_category": {
@@ -4637,11 +4637,11 @@
       "vacancy_proxy_addresses": 0
     },
     "48113007829": {
-      "blight_311_24mo": 37,
+      "blight_311_24mo": 39,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 1,
-        "graffiti": 10,
-        "litter": 26
+        "graffiti": 9,
+        "litter": 29
       },
       "violations_alltime_2013_2018": 1249,
       "violations_alltime_2013_2018_by_category": {
@@ -4694,11 +4694,11 @@
       "vacancy_proxy_addresses": 0
     },
     "48113012212": {
-      "blight_311_24mo": 85,
+      "blight_311_24mo": 89,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 4,
-        "graffiti": 0,
-        "litter": 81
+        "graffiti": 1,
+        "litter": 84
       },
       "violations_alltime_2013_2018": 1258,
       "violations_alltime_2013_2018_by_category": {
@@ -4846,11 +4846,11 @@
       "vacancy_proxy_addresses": 12
     },
     "48113012213": {
-      "blight_311_24mo": 14,
+      "blight_311_24mo": 13,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 1,
         "graffiti": 0,
-        "litter": 13
+        "litter": 12
       },
       "violations_alltime_2013_2018": 1784,
       "violations_alltime_2013_2018_by_category": {
@@ -4941,11 +4941,11 @@
       "vacancy_proxy_addresses": 0
     },
     "48113010003": {
-      "blight_311_24mo": 139,
+      "blight_311_24mo": 144,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 8,
         "graffiti": 15,
-        "litter": 116
+        "litter": 121
       },
       "violations_alltime_2013_2018": 1382,
       "violations_alltime_2013_2018_by_category": {
@@ -4982,8 +4982,8 @@
       "blight_311_24mo": 20,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 2,
-        "graffiti": 2,
-        "litter": 16
+        "graffiti": 3,
+        "litter": 15
       },
       "violations_alltime_2013_2018": 278,
       "violations_alltime_2013_2018_by_category": {
@@ -5001,8 +5001,8 @@
       "blight_311_24mo": 12,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 0,
-        "graffiti": 9,
-        "litter": 3
+        "graffiti": 6,
+        "litter": 6
       },
       "violations_alltime_2013_2018": 61,
       "violations_alltime_2013_2018_by_category": {
@@ -5476,8 +5476,8 @@
       "blight_311_24mo": 19,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 2,
-        "graffiti": 3,
-        "litter": 14
+        "graffiti": 2,
+        "litter": 15
       },
       "violations_alltime_2013_2018": 508,
       "violations_alltime_2013_2018_by_category": {
@@ -5891,10 +5891,10 @@
       "vacancy_proxy_addresses": 91
     },
     "48113008401": {
-      "blight_311_24mo": 21,
+      "blight_311_24mo": 23,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 1,
-        "graffiti": 2,
+        "graffiti": 4,
         "litter": 18
       },
       "violations_alltime_2013_2018": 2404,
@@ -5986,11 +5986,11 @@
       "vacancy_proxy_addresses": 0
     },
     "48113011202": {
-      "blight_311_24mo": 18,
+      "blight_311_24mo": 20,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 6,
         "graffiti": 1,
-        "litter": 11
+        "litter": 13
       },
       "violations_alltime_2013_2018": 1413,
       "violations_alltime_2013_2018_by_category": {
@@ -6043,10 +6043,10 @@
       "vacancy_proxy_addresses": 0
     },
     "48113007834": {
-      "blight_311_24mo": 12,
+      "blight_311_24mo": 11,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 0,
-        "graffiti": 11,
+        "graffiti": 10,
         "litter": 1
       },
       "violations_alltime_2013_2018": 42,
@@ -6062,10 +6062,10 @@
       "vacancy_proxy_addresses": 0
     },
     "48113007835": {
-      "blight_311_24mo": 5,
+      "blight_311_24mo": 3,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 0,
-        "graffiti": 2,
+        "graffiti": 0,
         "litter": 3
       },
       "violations_alltime_2013_2018": 26,
@@ -6138,10 +6138,10 @@
       "vacancy_proxy_addresses": 19
     },
     "48113009002": {
-      "blight_311_24mo": 15,
+      "blight_311_24mo": 16,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 2,
-        "graffiti": 0,
+        "graffiti": 1,
         "litter": 13
       },
       "violations_alltime_2013_2018": 987,
@@ -6176,11 +6176,11 @@
       "vacancy_proxy_addresses": 0
     },
     "48113007833": {
-      "blight_311_24mo": 21,
+      "blight_311_24mo": 23,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 0,
         "graffiti": 2,
-        "litter": 19
+        "litter": 21
       },
       "violations_alltime_2013_2018": 60,
       "violations_alltime_2013_2018_by_category": {
@@ -6651,11 +6651,11 @@
       "vacancy_proxy_addresses": 0
     },
     "48113011901": {
-      "blight_311_24mo": 49,
+      "blight_311_24mo": 50,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 1,
         "graffiti": 2,
-        "litter": 46
+        "litter": 47
       },
       "violations_alltime_2013_2018": 2153,
       "violations_alltime_2013_2018_by_category": {
@@ -6784,11 +6784,11 @@
       "vacancy_proxy_addresses": 35
     },
     "48113001601": {
-      "blight_311_24mo": 30,
+      "blight_311_24mo": 41,
       "blight_311_24mo_by_category": {
-        "illegal_dumping": 0,
-        "graffiti": 14,
-        "litter": 16
+        "illegal_dumping": 1,
+        "graffiti": 23,
+        "litter": 17
       },
       "violations_alltime_2013_2018": 571,
       "violations_alltime_2013_2018_by_category": {
@@ -6803,11 +6803,11 @@
       "vacancy_proxy_addresses": 16
     },
     "48113007828": {
-      "blight_311_24mo": 21,
+      "blight_311_24mo": 25,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 0,
-        "graffiti": 4,
-        "litter": 17
+        "graffiti": 6,
+        "litter": 19
       },
       "violations_alltime_2013_2018": 23,
       "violations_alltime_2013_2018_by_category": {
@@ -6841,11 +6841,11 @@
       "vacancy_proxy_addresses": 8
     },
     "48113002703": {
-      "blight_311_24mo": 95,
+      "blight_311_24mo": 98,
       "blight_311_24mo_by_category": {
-        "illegal_dumping": 8,
+        "illegal_dumping": 9,
         "graffiti": 2,
-        "litter": 85
+        "litter": 87
       },
       "violations_alltime_2013_2018": 9770,
       "violations_alltime_2013_2018_by_category": {
@@ -6862,9 +6862,9 @@
     "48113020900": {
       "blight_311_24mo": 137,
       "blight_311_24mo_by_category": {
-        "illegal_dumping": 13,
+        "illegal_dumping": 11,
         "graffiti": 2,
-        "litter": 122
+        "litter": 124
       },
       "violations_alltime_2013_2018": 5161,
       "violations_alltime_2013_2018_by_category": {
@@ -6898,10 +6898,10 @@
       "vacancy_proxy_addresses": 0
     },
     "48113021000": {
-      "blight_311_24mo": 46,
+      "blight_311_24mo": 47,
       "blight_311_24mo_by_category": {
-        "illegal_dumping": 12,
-        "graffiti": 4,
+        "illegal_dumping": 11,
+        "graffiti": 6,
         "litter": 30
       },
       "violations_alltime_2013_2018": 6621,
@@ -7088,11 +7088,11 @@
       "vacancy_proxy_addresses": 0
     },
     "48113020402": {
-      "blight_311_24mo": 210,
+      "blight_311_24mo": 211,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 2,
-        "graffiti": 67,
-        "litter": 141
+        "graffiti": 66,
+        "litter": 143
       },
       "violations_alltime_2013_2018": 3229,
       "violations_alltime_2013_2018_by_category": {
@@ -7221,11 +7221,11 @@
       "vacancy_proxy_addresses": 0
     },
     "48113016709": {
-      "blight_311_24mo": 20,
+      "blight_311_24mo": 22,
       "blight_311_24mo_by_category": {
-        "illegal_dumping": 5,
+        "illegal_dumping": 6,
         "graffiti": 1,
-        "litter": 14
+        "litter": 15
       },
       "violations_alltime_2013_2018": 383,
       "violations_alltime_2013_2018_by_category": {
@@ -7297,10 +7297,10 @@
       "vacancy_proxy_addresses": 6
     },
     "48113019035": {
-      "blight_311_24mo": 14,
+      "blight_311_24mo": 13,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 1,
-        "graffiti": 2,
+        "graffiti": 1,
         "litter": 11
       },
       "violations_alltime_2013_2018": 157,
@@ -7392,11 +7392,11 @@
       "vacancy_proxy_addresses": 0
     },
     "48113017101": {
-      "blight_311_24mo": 17,
+      "blight_311_24mo": 18,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 3,
         "graffiti": 2,
-        "litter": 12
+        "litter": 13
       },
       "violations_alltime_2013_2018": 2003,
       "violations_alltime_2013_2018_by_category": {
@@ -7449,11 +7449,11 @@
       "vacancy_proxy_addresses": 0
     },
     "48113019208": {
-      "blight_311_24mo": 28,
+      "blight_311_24mo": 29,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 1,
-        "graffiti": 7,
-        "litter": 20
+        "graffiti": 6,
+        "litter": 22
       },
       "violations_alltime_2013_2018": 791,
       "violations_alltime_2013_2018_by_category": {
@@ -7924,11 +7924,11 @@
       "vacancy_proxy_addresses": 7
     },
     "48113013010": {
-      "blight_311_24mo": 45,
+      "blight_311_24mo": 44,
       "blight_311_24mo_by_category": {
-        "illegal_dumping": 3,
-        "graffiti": 1,
-        "litter": 41
+        "illegal_dumping": 2,
+        "graffiti": 0,
+        "litter": 42
       },
       "violations_alltime_2013_2018": 287,
       "violations_alltime_2013_2018_by_category": {
@@ -7962,11 +7962,11 @@
       "vacancy_proxy_addresses": 0
     },
     "48113013621": {
-      "blight_311_24mo": 9,
+      "blight_311_24mo": 10,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 0,
         "graffiti": 1,
-        "litter": 8
+        "litter": 9
       },
       "violations_alltime_2013_2018": 10,
       "violations_alltime_2013_2018_by_category": {
@@ -8114,11 +8114,11 @@
       "vacancy_proxy_addresses": 0
     },
     "48113018137": {
-      "blight_311_24mo": 1,
+      "blight_311_24mo": 2,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 0,
         "graffiti": 0,
-        "litter": 1
+        "litter": 2
       },
       "violations_alltime_2013_2018": 0,
       "violations_alltime_2013_2018_by_category": {
@@ -8266,10 +8266,10 @@
       "vacancy_proxy_addresses": 0
     },
     "48113019213": {
-      "blight_311_24mo": 6,
+      "blight_311_24mo": 5,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 1,
-        "graffiti": 4,
+        "graffiti": 3,
         "litter": 1
       },
       "violations_alltime_2013_2018": 85,
@@ -8342,11 +8342,11 @@
       "vacancy_proxy_addresses": 0
     },
     "48113010903": {
-      "blight_311_24mo": 10,
+      "blight_311_24mo": 11,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 0,
         "graffiti": 0,
-        "litter": 10
+        "litter": 11
       },
       "violations_alltime_2013_2018": 916,
       "violations_alltime_2013_2018_by_category": {
@@ -8399,11 +8399,11 @@
       "vacancy_proxy_addresses": 0
     },
     "48113020300": {
-      "blight_311_24mo": 68,
+      "blight_311_24mo": 67,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 7,
         "graffiti": 3,
-        "litter": 58
+        "litter": 57
       },
       "violations_alltime_2013_2018": 3172,
       "violations_alltime_2013_2018_by_category": {
@@ -8475,11 +8475,11 @@
       "vacancy_proxy_addresses": 0
     },
     "48113012301": {
-      "blight_311_24mo": 20,
+      "blight_311_24mo": 21,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 1,
         "graffiti": 0,
-        "litter": 19
+        "litter": 20
       },
       "violations_alltime_2013_2018": 1797,
       "violations_alltime_2013_2018_by_category": {
@@ -8494,9 +8494,9 @@
       "vacancy_proxy_addresses": 42
     },
     "48113012302": {
-      "blight_311_24mo": 29,
+      "blight_311_24mo": 28,
       "blight_311_24mo_by_category": {
-        "illegal_dumping": 3,
+        "illegal_dumping": 2,
         "graffiti": 1,
         "litter": 25
       },
@@ -8532,11 +8532,11 @@
       "vacancy_proxy_addresses": 0
     },
     "48113011002": {
-      "blight_311_24mo": 21,
+      "blight_311_24mo": 23,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 3,
         "graffiti": 2,
-        "litter": 16
+        "litter": 18
       },
       "violations_alltime_2013_2018": 1431,
       "violations_alltime_2013_2018_by_category": {
@@ -8551,11 +8551,11 @@
       "vacancy_proxy_addresses": 42
     },
     "48113011101": {
-      "blight_311_24mo": 31,
+      "blight_311_24mo": 33,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 1,
         "graffiti": 1,
-        "litter": 29
+        "litter": 31
       },
       "violations_alltime_2013_2018": 1293,
       "violations_alltime_2013_2018_by_category": {
@@ -8570,11 +8570,11 @@
       "vacancy_proxy_addresses": 36
     },
     "48113011103": {
-      "blight_311_24mo": 15,
+      "blight_311_24mo": 16,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 3,
         "graffiti": 1,
-        "litter": 11
+        "litter": 12
       },
       "violations_alltime_2013_2018": 1170,
       "violations_alltime_2013_2018_by_category": {
@@ -8627,11 +8627,11 @@
       "vacancy_proxy_addresses": 321
     },
     "48113010102": {
-      "blight_311_24mo": 79,
+      "blight_311_24mo": 81,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 5,
-        "graffiti": 25,
-        "litter": 49
+        "graffiti": 26,
+        "litter": 50
       },
       "violations_alltime_2013_2018": 3741,
       "violations_alltime_2013_2018_by_category": {
@@ -8646,9 +8646,9 @@
       "vacancy_proxy_addresses": 127
     },
     "48113010500": {
-      "blight_311_24mo": 37,
+      "blight_311_24mo": 36,
       "blight_311_24mo_by_category": {
-        "illegal_dumping": 2,
+        "illegal_dumping": 1,
         "graffiti": 2,
         "litter": 33
       },
@@ -8665,11 +8665,11 @@
       "vacancy_proxy_addresses": 90
     },
     "48113010601": {
-      "blight_311_24mo": 33,
+      "blight_311_24mo": 34,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 5,
         "graffiti": 1,
-        "litter": 27
+        "litter": 28
       },
       "violations_alltime_2013_2018": 1979,
       "violations_alltime_2013_2018_by_category": {
@@ -8722,11 +8722,11 @@
       "vacancy_proxy_addresses": 0
     },
     "48113020200": {
-      "blight_311_24mo": 67,
+      "blight_311_24mo": 68,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 10,
         "graffiti": 1,
-        "litter": 56
+        "litter": 57
       },
       "violations_alltime_2013_2018": 2622,
       "violations_alltime_2013_2018_by_category": {
@@ -8798,11 +8798,11 @@
       "vacancy_proxy_addresses": 0
     },
     "48113000606": {
-      "blight_311_24mo": 25,
+      "blight_311_24mo": 27,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 1,
         "graffiti": 6,
-        "litter": 18
+        "litter": 20
       },
       "violations_alltime_2013_2018": 375,
       "violations_alltime_2013_2018_by_category": {
@@ -8836,11 +8836,11 @@
       "vacancy_proxy_addresses": 0
     },
     "48113007812": {
-      "blight_311_24mo": 18,
+      "blight_311_24mo": 19,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 1,
         "graffiti": 2,
-        "litter": 15
+        "litter": 16
       },
       "violations_alltime_2013_2018": 246,
       "violations_alltime_2013_2018_by_category": {
@@ -8931,11 +8931,11 @@
       "vacancy_proxy_addresses": 0
     },
     "48113007809": {
-      "blight_311_24mo": 52,
+      "blight_311_24mo": 58,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 1,
-        "graffiti": 3,
-        "litter": 48
+        "graffiti": 4,
+        "litter": 53
       },
       "violations_alltime_2013_2018": 603,
       "violations_alltime_2013_2018_by_category": {
@@ -8988,11 +8988,11 @@
       "vacancy_proxy_addresses": 1
     },
     "48113009900": {
-      "blight_311_24mo": 72,
+      "blight_311_24mo": 74,
       "blight_311_24mo_by_category": {
-        "illegal_dumping": 9,
+        "illegal_dumping": 10,
         "graffiti": 3,
-        "litter": 60
+        "litter": 61
       },
       "violations_alltime_2013_2018": 1966,
       "violations_alltime_2013_2018_by_category": {
@@ -9064,10 +9064,10 @@
       "vacancy_proxy_addresses": 0
     },
     "48113009103": {
-      "blight_311_24mo": 4,
+      "blight_311_24mo": 5,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 0,
-        "graffiti": 0,
+        "graffiti": 1,
         "litter": 4
       },
       "violations_alltime_2013_2018": 490,
@@ -9083,11 +9083,11 @@
       "vacancy_proxy_addresses": 18
     },
     "48113001504": {
-      "blight_311_24mo": 18,
+      "blight_311_24mo": 22,
       "blight_311_24mo_by_category": {
-        "illegal_dumping": 2,
-        "graffiti": 3,
-        "litter": 13
+        "illegal_dumping": 3,
+        "graffiti": 5,
+        "litter": 14
       },
       "violations_alltime_2013_2018": 1104,
       "violations_alltime_2013_2018_by_category": {
@@ -9121,11 +9121,11 @@
       "vacancy_proxy_addresses": 0
     },
     "48113006800": {
-      "blight_311_24mo": 30,
+      "blight_311_24mo": 31,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 1,
-        "graffiti": 2,
-        "litter": 27
+        "graffiti": 4,
+        "litter": 26
       },
       "violations_alltime_2013_2018": 993,
       "violations_alltime_2013_2018_by_category": {
@@ -9273,11 +9273,11 @@
       "vacancy_proxy_addresses": 0
     },
     "48113000100": {
-      "blight_311_24mo": 32,
+      "blight_311_24mo": 35,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 1,
-        "graffiti": 12,
-        "litter": 19
+        "graffiti": 13,
+        "litter": 21
       },
       "violations_alltime_2013_2018": 872,
       "violations_alltime_2013_2018_by_category": {
@@ -9311,11 +9311,11 @@
       "vacancy_proxy_addresses": 8
     },
     "48113000202": {
-      "blight_311_24mo": 17,
+      "blight_311_24mo": 16,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 0,
         "graffiti": 1,
-        "litter": 16
+        "litter": 15
       },
       "violations_alltime_2013_2018": 778,
       "violations_alltime_2013_2018_by_category": {
@@ -9387,11 +9387,11 @@
       "vacancy_proxy_addresses": 4
     },
     "48113001001": {
-      "blight_311_24mo": 7,
+      "blight_311_24mo": 6,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 0,
         "graffiti": 0,
-        "litter": 7
+        "litter": 6
       },
       "violations_alltime_2013_2018": 728,
       "violations_alltime_2013_2018_by_category": {
@@ -9406,10 +9406,10 @@
       "vacancy_proxy_addresses": 16
     },
     "48113001002": {
-      "blight_311_24mo": 32,
+      "blight_311_24mo": 31,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 0,
-        "graffiti": 8,
+        "graffiti": 7,
         "litter": 24
       },
       "violations_alltime_2013_2018": 1362,
@@ -9425,11 +9425,11 @@
       "vacancy_proxy_addresses": 27
     },
     "48113001102": {
-      "blight_311_24mo": 3,
+      "blight_311_24mo": 4,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 0,
         "graffiti": 1,
-        "litter": 2
+        "litter": 3
       },
       "violations_alltime_2013_2018": 619,
       "violations_alltime_2013_2018_by_category": {
@@ -9463,11 +9463,11 @@
       "vacancy_proxy_addresses": 25
     },
     "48113001301": {
-      "blight_311_24mo": 21,
+      "blight_311_24mo": 26,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 1,
-        "graffiti": 5,
-        "litter": 15
+        "graffiti": 9,
+        "litter": 16
       },
       "violations_alltime_2013_2018": 853,
       "violations_alltime_2013_2018_by_category": {
@@ -9482,11 +9482,11 @@
       "vacancy_proxy_addresses": 12
     },
     "48113001302": {
-      "blight_311_24mo": 28,
+      "blight_311_24mo": 31,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 0,
         "graffiti": 9,
-        "litter": 19
+        "litter": 22
       },
       "violations_alltime_2013_2018": 1188,
       "violations_alltime_2013_2018_by_category": {
@@ -9523,8 +9523,8 @@
       "blight_311_24mo": 23,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 1,
-        "graffiti": 11,
-        "litter": 11
+        "graffiti": 10,
+        "litter": 12
       },
       "violations_alltime_2013_2018": 1936,
       "violations_alltime_2013_2018_by_category": {
@@ -9539,10 +9539,10 @@
       "vacancy_proxy_addresses": 46
     },
     "48113001502": {
-      "blight_311_24mo": 28,
+      "blight_311_24mo": 29,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 5,
-        "graffiti": 2,
+        "graffiti": 3,
         "litter": 21
       },
       "violations_alltime_2013_2018": 3116,
@@ -9634,9 +9634,9 @@
       "vacancy_proxy_addresses": 0
     },
     "48113009303": {
-      "blight_311_24mo": 17,
+      "blight_311_24mo": 18,
       "blight_311_24mo_by_category": {
-        "illegal_dumping": 6,
+        "illegal_dumping": 7,
         "graffiti": 0,
         "litter": 11
       },
@@ -9672,11 +9672,11 @@
       "vacancy_proxy_addresses": 0
     },
     "48113011601": {
-      "blight_311_24mo": 21,
+      "blight_311_24mo": 23,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 1,
         "graffiti": 0,
-        "litter": 20
+        "litter": 22
       },
       "violations_alltime_2013_2018": 1415,
       "violations_alltime_2013_2018_by_category": {
@@ -9748,11 +9748,11 @@
       "vacancy_proxy_addresses": 7
     },
     "48113007102": {
-      "blight_311_24mo": 18,
+      "blight_311_24mo": 16,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 1,
         "graffiti": 1,
-        "litter": 16
+        "litter": 14
       },
       "violations_alltime_2013_2018": 3093,
       "violations_alltime_2013_2018_by_category": {
@@ -9786,11 +9786,11 @@
       "vacancy_proxy_addresses": 5
     },
     "48113007302": {
-      "blight_311_24mo": 20,
+      "blight_311_24mo": 18,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 1,
-        "graffiti": 4,
-        "litter": 15
+        "graffiti": 3,
+        "litter": 14
       },
       "violations_alltime_2013_2018": 730,
       "violations_alltime_2013_2018_by_category": {
@@ -9824,11 +9824,11 @@
       "vacancy_proxy_addresses": 119
     },
     "48113007810": {
-      "blight_311_24mo": 66,
+      "blight_311_24mo": 71,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 2,
-        "graffiti": 15,
-        "litter": 49
+        "graffiti": 16,
+        "litter": 53
       },
       "violations_alltime_2013_2018": 492,
       "violations_alltime_2013_2018_by_category": {
@@ -10073,9 +10073,9 @@
     "48113010701": {
       "blight_311_24mo": 63,
       "blight_311_24mo_by_category": {
-        "illegal_dumping": 0,
+        "illegal_dumping": 1,
         "graffiti": 6,
-        "litter": 57
+        "litter": 56
       },
       "violations_alltime_2013_2018": 1009,
       "violations_alltime_2013_2018_by_category": {
@@ -10109,11 +10109,11 @@
       "vacancy_proxy_addresses": 0
     },
     "48113004202": {
-      "blight_311_24mo": 24,
+      "blight_311_24mo": 26,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 0,
         "graffiti": 6,
-        "litter": 18
+        "litter": 20
       },
       "violations_alltime_2013_2018": 878,
       "violations_alltime_2013_2018_by_category": {
@@ -10128,10 +10128,10 @@
       "vacancy_proxy_addresses": 34
     },
     "48113004300": {
-      "blight_311_24mo": 547,
+      "blight_311_24mo": 543,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 4,
-        "graffiti": 136,
+        "graffiti": 132,
         "litter": 407
       },
       "violations_alltime_2013_2018": 2380,
@@ -10147,11 +10147,11 @@
       "vacancy_proxy_addresses": 56
     },
     "48113004400": {
-      "blight_311_24mo": 126,
+      "blight_311_24mo": 125,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 0,
-        "graffiti": 13,
-        "litter": 113
+        "graffiti": 11,
+        "litter": 114
       },
       "violations_alltime_2013_2018": 650,
       "violations_alltime_2013_2018_by_category": {
@@ -10166,11 +10166,11 @@
       "vacancy_proxy_addresses": 14
     },
     "48113004500": {
-      "blight_311_24mo": 25,
+      "blight_311_24mo": 26,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 6,
         "graffiti": 4,
-        "litter": 15
+        "litter": 16
       },
       "violations_alltime_2013_2018": 1694,
       "violations_alltime_2013_2018_by_category": {
@@ -10242,11 +10242,11 @@
       "vacancy_proxy_addresses": 7
     },
     "48113013619": {
-      "blight_311_24mo": 8,
+      "blight_311_24mo": 9,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 2,
         "graffiti": 2,
-        "litter": 4
+        "litter": 5
       },
       "violations_alltime_2013_2018": 769,
       "violations_alltime_2013_2018_by_category": {
@@ -10565,11 +10565,11 @@
       "vacancy_proxy_addresses": 0
     },
     "48113019040": {
-      "blight_311_24mo": 3,
+      "blight_311_24mo": 4,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 0,
         "graffiti": 1,
-        "litter": 2
+        "litter": 3
       },
       "violations_alltime_2013_2018": 36,
       "violations_alltime_2013_2018_by_category": {
@@ -10584,11 +10584,11 @@
       "vacancy_proxy_addresses": 1
     },
     "48113018506": {
-      "blight_311_24mo": 21,
+      "blight_311_24mo": 23,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 1,
         "graffiti": 7,
-        "litter": 13
+        "litter": 15
       },
       "violations_alltime_2013_2018": 246,
       "violations_alltime_2013_2018_by_category": {
@@ -10793,11 +10793,11 @@
       "vacancy_proxy_addresses": 0
     },
     "48113012601": {
-      "blight_311_24mo": 10,
+      "blight_311_24mo": 11,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 0,
         "graffiti": 1,
-        "litter": 9
+        "litter": 10
       },
       "violations_alltime_2013_2018": 1800,
       "violations_alltime_2013_2018_by_category": {
@@ -10812,9 +10812,9 @@
       "vacancy_proxy_addresses": 29
     },
     "48113012701": {
-      "blight_311_24mo": 35,
+      "blight_311_24mo": 34,
       "blight_311_24mo_by_category": {
-        "illegal_dumping": 5,
+        "illegal_dumping": 4,
         "graffiti": 4,
         "litter": 26
       },
@@ -10831,10 +10831,10 @@
       "vacancy_proxy_addresses": 36
     },
     "48113012702": {
-      "blight_311_24mo": 28,
+      "blight_311_24mo": 29,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 2,
-        "graffiti": 3,
+        "graffiti": 4,
         "litter": 23
       },
       "violations_alltime_2013_2018": 1619,
@@ -10850,11 +10850,11 @@
       "vacancy_proxy_addresses": 39
     },
     "48113012900": {
-      "blight_311_24mo": 53,
+      "blight_311_24mo": 55,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 6,
         "graffiti": 9,
-        "litter": 38
+        "litter": 40
       },
       "violations_alltime_2013_2018": 1588,
       "violations_alltime_2013_2018_by_category": {
@@ -11002,10 +11002,10 @@
       "vacancy_proxy_addresses": 0
     },
     "48113006402": {
-      "blight_311_24mo": 25,
+      "blight_311_24mo": 24,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 1,
-        "graffiti": 2,
+        "graffiti": 1,
         "litter": 22
       },
       "violations_alltime_2013_2018": 1105,
@@ -11021,11 +11021,11 @@
       "vacancy_proxy_addresses": 22
     },
     "48113010804": {
-      "blight_311_24mo": 11,
+      "blight_311_24mo": 13,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 0,
         "graffiti": 1,
-        "litter": 10
+        "litter": 12
       },
       "violations_alltime_2013_2018": 923,
       "violations_alltime_2013_2018_by_category": {
@@ -11040,11 +11040,11 @@
       "vacancy_proxy_addresses": 17
     },
     "48113010805": {
-      "blight_311_24mo": 22,
+      "blight_311_24mo": 25,
       "blight_311_24mo_by_category": {
-        "illegal_dumping": 3,
+        "illegal_dumping": 4,
         "graffiti": 0,
-        "litter": 19
+        "litter": 21
       },
       "violations_alltime_2013_2018": 835,
       "violations_alltime_2013_2018_by_category": {
@@ -11116,11 +11116,11 @@
       "vacancy_proxy_addresses": 0
     },
     "48113007823": {
-      "blight_311_24mo": 46,
+      "blight_311_24mo": 38,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 1,
-        "graffiti": 23,
-        "litter": 22
+        "graffiti": 13,
+        "litter": 24
       },
       "violations_alltime_2013_2018": 75,
       "violations_alltime_2013_2018_by_category": {
@@ -11135,11 +11135,11 @@
       "vacancy_proxy_addresses": 1
     },
     "48113007822": {
-      "blight_311_24mo": 46,
+      "blight_311_24mo": 45,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 0,
         "graffiti": 8,
-        "litter": 38
+        "litter": 37
       },
       "violations_alltime_2013_2018": 87,
       "violations_alltime_2013_2018_by_category": {
@@ -11154,11 +11154,11 @@
       "vacancy_proxy_addresses": 0
     },
     "48113007821": {
-      "blight_311_24mo": 13,
+      "blight_311_24mo": 14,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 0,
         "graffiti": 0,
-        "litter": 13
+        "litter": 14
       },
       "violations_alltime_2013_2018": 67,
       "violations_alltime_2013_2018_by_category": {
@@ -11173,11 +11173,11 @@
       "vacancy_proxy_addresses": 1
     },
     "48113013011": {
-      "blight_311_24mo": 2,
+      "blight_311_24mo": 3,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 0,
         "graffiti": 0,
-        "litter": 2
+        "litter": 3
       },
       "violations_alltime_2013_2018": 164,
       "violations_alltime_2013_2018_by_category": {
@@ -11211,11 +11211,11 @@
       "vacancy_proxy_addresses": 0
     },
     "48113013005": {
-      "blight_311_24mo": 20,
+      "blight_311_24mo": 21,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 1,
         "graffiti": 0,
-        "litter": 19
+        "litter": 20
       },
       "violations_alltime_2013_2018": 1105,
       "violations_alltime_2013_2018_by_category": {
@@ -11230,11 +11230,11 @@
       "vacancy_proxy_addresses": 15
     },
     "48113013007": {
-      "blight_311_24mo": 12,
+      "blight_311_24mo": 14,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 3,
         "graffiti": 1,
-        "litter": 8
+        "litter": 10
       },
       "violations_alltime_2013_2018": 945,
       "violations_alltime_2013_2018_by_category": {
@@ -11249,11 +11249,11 @@
       "vacancy_proxy_addresses": 18
     },
     "48113013008": {
-      "blight_311_24mo": 14,
+      "blight_311_24mo": 15,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 1,
         "graffiti": 7,
-        "litter": 6
+        "litter": 7
       },
       "violations_alltime_2013_2018": 258,
       "violations_alltime_2013_2018_by_category": {
@@ -11268,11 +11268,11 @@
       "vacancy_proxy_addresses": 4
     },
     "48113013009": {
-      "blight_311_24mo": 14,
+      "blight_311_24mo": 12,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 0,
         "graffiti": 6,
-        "litter": 8
+        "litter": 6
       },
       "violations_alltime_2013_2018": 501,
       "violations_alltime_2013_2018_by_category": {
@@ -11287,11 +11287,11 @@
       "vacancy_proxy_addresses": 11
     },
     "48113013101": {
-      "blight_311_24mo": 39,
+      "blight_311_24mo": 41,
       "blight_311_24mo_by_category": {
-        "illegal_dumping": 3,
-        "graffiti": 21,
-        "litter": 15
+        "illegal_dumping": 4,
+        "graffiti": 20,
+        "litter": 17
       },
       "violations_alltime_2013_2018": 398,
       "violations_alltime_2013_2018_by_category": {
@@ -11344,11 +11344,11 @@
       "vacancy_proxy_addresses": 2
     },
     "48113007825": {
-      "blight_311_24mo": 16,
+      "blight_311_24mo": 17,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 1,
         "graffiti": 3,
-        "litter": 12
+        "litter": 13
       },
       "violations_alltime_2013_2018": 253,
       "violations_alltime_2013_2018_by_category": {
@@ -11648,10 +11648,10 @@
       "vacancy_proxy_addresses": 9
     },
     "48113013606": {
-      "blight_311_24mo": 19,
+      "blight_311_24mo": 20,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 2,
-        "graffiti": 1,
+        "graffiti": 2,
         "litter": 16
       },
       "violations_alltime_2013_2018": 805,
@@ -11667,11 +11667,11 @@
       "vacancy_proxy_addresses": 5
     },
     "48113013608": {
-      "blight_311_24mo": 27,
+      "blight_311_24mo": 29,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 1,
-        "graffiti": 0,
-        "litter": 26
+        "graffiti": 1,
+        "litter": 27
       },
       "violations_alltime_2013_2018": 409,
       "violations_alltime_2013_2018_by_category": {
@@ -11819,11 +11819,11 @@
       "vacancy_proxy_addresses": 34
     },
     "48113009402": {
-      "blight_311_24mo": 7,
+      "blight_311_24mo": 8,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 1,
         "graffiti": 1,
-        "litter": 5
+        "litter": 6
       },
       "violations_alltime_2013_2018": 873,
       "violations_alltime_2013_2018_by_category": {
@@ -11914,11 +11914,11 @@
       "vacancy_proxy_addresses": 0
     },
     "48113007912": {
-      "blight_311_24mo": 11,
+      "blight_311_24mo": 12,
       "blight_311_24mo_by_category": {
         "illegal_dumping": 0,
         "graffiti": 4,
-        "litter": 7
+        "litter": 8
       },
       "violations_alltime_2013_2018": 49,
       "violations_alltime_2013_2018_by_category": {

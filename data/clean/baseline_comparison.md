@@ -1,6 +1,6 @@
 # Published-Baseline Validation (Phase 3.5)
 
-_Generated 2026-12-02T07:20:13.369999+00:00_
+_Generated 2027-01-01T17:48:04.217104+00:00_
 
 **County population denominator:** 2,604,053 (sum of totpop across svi_tracts.geojson (ACS 2020-2024 5-year), ~2.6M)
 
@@ -31,43 +31,43 @@ _Generated 2026-12-02T07:20:13.369999+00:00_
 
 | ZIP | Prior tier | Our modal tier | Tier of mean score | Our mean composite | Tracts (scored) | Weighting | Agree (modal) |
 |---|---|---|---|---|---|---|---|
-| 75215 | 1 | 2 | 2 | 0.5091 | 6 (6) | population (areal-apportioned) | N |
-| 75210 | 1 | 2 | 2 | 0.4835 | 4 (4) | population (areal-apportioned) | N |
-| 75211 | 1 | 2 | 2 | 0.506 | 19 (19) | population (areal-apportioned) | N |
-| 75212 | 1 | 2 | 2 | 0.5294 | 7 (7) | population (areal-apportioned) | N |
-| 75203 | 1 | 2 | 1 | 0.5482 | 10 (10) | population (areal-apportioned) | N |
-| 75224 | 1 | 2 | 2 | 0.5216 | 11 (11) | population (areal-apportioned) | N |
-| 75201 | 2 | 3 | 3 | 0.3554 | 9 (9) | population (areal-apportioned) | N |
-| 75204 | 2 | 3 | 3 | 0.3862 | 15 (15) | population (areal-apportioned) | N |
-| 75226 | 2 | 2 | 2 | 0.4345 | 5 (5) | population (areal-apportioned) | Y |
-| 75217 | 3 | 1 | 1 | 0.5907 | 22 (22) | population (areal-apportioned) | N |
-| 75227 | 3 | 1 | 2 | 0.4994 | 13 (13) | population (areal-apportioned) | N |
+| 75215 | 1 | 2 | 2 | 0.5086 | 6 (6) | population (areal-apportioned) | N |
+| 75210 | 1 | 2 | 2 | 0.4828 | 4 (4) | population (areal-apportioned) | N |
+| 75211 | 1 | 2 | 2 | 0.5054 | 19 (19) | population (areal-apportioned) | N |
+| 75212 | 1 | 2 | 2 | 0.5285 | 7 (7) | population (areal-apportioned) | N |
+| 75203 | 1 | 2 | 1 | 0.5472 | 10 (10) | population (areal-apportioned) | N |
+| 75224 | 1 | 2 | 2 | 0.5211 | 11 (11) | population (areal-apportioned) | N |
+| 75201 | 2 | 3 | 3 | 0.3551 | 9 (9) | population (areal-apportioned) | N |
+| 75204 | 2 | 3 | 3 | 0.3866 | 15 (15) | population (areal-apportioned) | N |
+| 75226 | 2 | 2 | 2 | 0.4358 | 5 (5) | population (areal-apportioned) | Y |
+| 75217 | 3 | 1 | 1 | 0.59 | 22 (22) | population (areal-apportioned) | N |
+| 75227 | 3 | 1 | 2 | 0.4988 | 13 (13) | population (areal-apportioned) | N |
 
 ## Ordering verdict
 
 **Prior Tier-1 South/West Dallas ZIPs remain elevated: 6/6 stay in our Tier 1-2 band (none drop to Tier 3), so the core high-vulnerability geography holds. Exact tier labels shift because the composite adds naloxone-distance and transit-access layers absent from the prior ZIP analysis: these promote peripheral southeast Dallas (e.g. 75217) into the highest tier and drop affluent downtown/uptown (75201, 75204) to Tier 3. Relative ordering is broadly preserved for deprivation-driven ZIPs but the composite is not a pure re-labeling of the prior ZIP tiers.**
 
-- Prior Tier-1 (South/West Dallas) mean composite: **0.5163**
-- Prior Tier-3 mean composite: **0.5451**
+- Prior Tier-1 (South/West Dallas) mean composite: **0.5156**
+- Prior Tier-3 mean composite: **0.5444**
 - Prior Tier-1 mean still above prior Tier-3 mean: **False**
 - Prior Tier-1 ZIPs in our Tier 1 (modal tier): **0/6**
 - Prior Tier-1 ZIPs in our Tier 1 (by mean-score tier): **1/6**
 - Prior Tier-1 ZIPs remaining Tier 1 or 2 (not dropped to Tier 3): **6/6**
-- Prior Tier-3 ZIPs newly elevated to Tier 1/2 by the composite: **[('75217', 0.5907, 1), ('75227', 0.4994, 2)]**
+- Prior Tier-3 ZIPs newly elevated to Tier 1/2 by the composite: **[('75217', 0.59, 1), ('75227', 0.4988, 2)]**
 
 Our ZIP ranking, highest to lowest composite (zip, mean composite, our mean-score tier, prior tier):
 
-- 75217: 0.5907 (ours T1, prior T3)
-- 75203: 0.5482 (ours T1, prior T1)
-- 75212: 0.5294 (ours T2, prior T1)
-- 75224: 0.5216 (ours T2, prior T1)
-- 75215: 0.5091 (ours T2, prior T1)
-- 75211: 0.506 (ours T2, prior T1)
-- 75227: 0.4994 (ours T2, prior T3)
-- 75210: 0.4835 (ours T2, prior T1)
-- 75226: 0.4345 (ours T2, prior T2)
-- 75204: 0.3862 (ours T3, prior T2)
-- 75201: 0.3554 (ours T3, prior T2)
+- 75217: 0.59 (ours T1, prior T3)
+- 75203: 0.5472 (ours T1, prior T1)
+- 75212: 0.5285 (ours T2, prior T1)
+- 75224: 0.5211 (ours T2, prior T1)
+- 75215: 0.5086 (ours T2, prior T1)
+- 75211: 0.5054 (ours T2, prior T1)
+- 75227: 0.4988 (ours T2, prior T3)
+- 75210: 0.4828 (ours T2, prior T1)
+- 75226: 0.4358 (ours T2, prior T2)
+- 75204: 0.3866 (ours T3, prior T2)
+- 75201: 0.3551 (ours T3, prior T2)
 
 ## Method / notes
 

@@ -53,7 +53,7 @@
       "type": "Feature",
       "properties": {
         "geoid": "48113000300",
-        "n_candidates": 14
+        "n_candidates": 16
       },
       "geometry": {
         "type": "Point",
@@ -81,7 +81,7 @@
       "type": "Feature",
       "properties": {
         "geoid": "48113000405",
-        "n_candidates": 9
+        "n_candidates": 8
       },
       "geometry": {
         "type": "Point",
@@ -249,7 +249,7 @@
       "type": "Feature",
       "properties": {
         "geoid": "48113000609",
-        "n_candidates": 4
+        "n_candidates": 5
       },
       "geometry": {
         "type": "Point",
@@ -669,7 +669,7 @@
       "type": "Feature",
       "properties": {
         "geoid": "48113001902",
-        "n_candidates": 23
+        "n_candidates": 27
       },
       "geometry": {
         "type": "Point",
@@ -725,7 +725,7 @@
       "type": "Feature",
       "properties": {
         "geoid": "48113002200",
-        "n_candidates": 23
+        "n_candidates": 24
       },
       "geometry": {
         "type": "Point",
@@ -1075,7 +1075,7 @@
       "type": "Feature",
       "properties": {
         "geoid": "48113006001",
-        "n_candidates": 5
+        "n_candidates": 6
       },
       "geometry": {
         "type": "Point",
@@ -1341,7 +1341,7 @@
       "type": "Feature",
       "properties": {
         "geoid": "48113007301",
-        "n_candidates": 41
+        "n_candidates": 48
       },
       "geometry": {
         "type": "Point",
@@ -1831,7 +1831,7 @@
       "type": "Feature",
       "properties": {
         "geoid": "48113007914",
-        "n_candidates": 15
+        "n_candidates": 16
       },
       "geometry": {
         "type": "Point",
@@ -2503,7 +2503,7 @@
       "type": "Feature",
       "properties": {
         "geoid": "48113010003",
-        "n_candidates": 99
+        "n_candidates": 100
       },
       "geometry": {
         "type": "Point",
@@ -3357,7 +3357,7 @@
       "type": "Feature",
       "properties": {
         "geoid": "48113013005",
-        "n_candidates": 12
+        "n_candidates": 11
       },
       "geometry": {
         "type": "Point",
@@ -3469,7 +3469,7 @@
       "type": "Feature",
       "properties": {
         "geoid": "48113013101",
-        "n_candidates": 7
+        "n_candidates": 6
       },
       "geometry": {
         "type": "Point",
@@ -3693,7 +3693,7 @@
       "type": "Feature",
       "properties": {
         "geoid": "48113013618",
-        "n_candidates": 5
+        "n_candidates": 6
       },
       "geometry": {
         "type": "Point",
@@ -3819,7 +3819,7 @@
       "type": "Feature",
       "properties": {
         "geoid": "48113013715",
-        "n_candidates": 2
+        "n_candidates": 3
       },
       "geometry": {
         "type": "Point",
@@ -3861,7 +3861,7 @@
       "type": "Feature",
       "properties": {
         "geoid": "48113013718",
-        "n_candidates": 6
+        "n_candidates": 7
       },
       "geometry": {
         "type": "Point",
@@ -4701,7 +4701,7 @@
       "type": "Feature",
       "properties": {
         "geoid": "48113014501",
-        "n_candidates": 5
+        "n_candidates": 6
       },
       "geometry": {
         "type": "Point",
@@ -4855,7 +4855,7 @@
       "type": "Feature",
       "properties": {
         "geoid": "48113015202",
-        "n_candidates": 3
+        "n_candidates": 4
       },
       "geometry": {
         "type": "Point",
@@ -5387,7 +5387,7 @@
       "type": "Feature",
       "properties": {
         "geoid": "48113016517",
-        "n_candidates": 8
+        "n_candidates": 9
       },
       "geometry": {
         "type": "Point",
@@ -5443,7 +5443,7 @@
       "type": "Feature",
       "properties": {
         "geoid": "48113016522",
-        "n_candidates": 25
+        "n_candidates": 24
       },
       "geometry": {
         "type": "Point",
@@ -5667,7 +5667,7 @@
       "type": "Feature",
       "properties": {
         "geoid": "48113016622",
-        "n_candidates": 5
+        "n_candidates": 6
       },
       "geometry": {
         "type": "Point",
@@ -6577,7 +6577,7 @@
       "type": "Feature",
       "properties": {
         "geoid": "48113017819",
-        "n_candidates": 5
+        "n_candidates": 6
       },
       "geometry": {
         "type": "Point",
@@ -6689,7 +6689,7 @@
       "type": "Feature",
       "properties": {
         "geoid": "48113018120",
-        "n_candidates": 2
+        "n_candidates": 3
       },
       "geometry": {
         "type": "Point",
@@ -7459,7 +7459,7 @@
       "type": "Feature",
       "properties": {
         "geoid": "48113019024",
-        "n_candidates": 11
+        "n_candidates": 14
       },
       "geometry": {
         "type": "Point",
@@ -7627,7 +7627,7 @@
       "type": "Feature",
       "properties": {
         "geoid": "48113019039",
-        "n_candidates": 7
+        "n_candidates": 8
       },
       "geometry": {
         "type": "Point",
@@ -7809,7 +7809,7 @@
       "type": "Feature",
       "properties": {
         "geoid": "48113019102",
-        "n_candidates": 5
+        "n_candidates": 8
       },
       "geometry": {
         "type": "Point",
@@ -7851,7 +7851,7 @@
       "type": "Feature",
       "properties": {
         "geoid": "48113019205",
-        "n_candidates": 15
+        "n_candidates": 16
       },
       "geometry": {
         "type": "Point",
@@ -7893,7 +7893,7 @@
       "type": "Feature",
       "properties": {
         "geoid": "48113019211",
-        "n_candidates": 13
+        "n_candidates": 17
       },
       "geometry": {
         "type": "Point",
@@ -7977,7 +7977,7 @@
       "type": "Feature",
       "properties": {
         "geoid": "48113019501",
-        "n_candidates": 7
+        "n_candidates": 10
       },
       "geometry": {
         "type": "Point",
@@ -8187,7 +8187,7 @@
       "type": "Feature",
       "properties": {
         "geoid": "48113021000",
-        "n_candidates": 6
+        "n_candidates": 7
       },
       "geometry": {
         "type": "Point",
